@@ -1,7 +1,8 @@
 # Hourly Solana Trading Bot
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/c/u-anhtan7d123-hourly-solana-trading-3554cf3e)
-[![make.fun](https://make.fun/badge.svg)](https://make.fun)
+[![make.fun](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e.svg)](https://make.fun/c/u-anhtan7d123-hourly-solana-trading-3554cf3e)
+[![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e/qaz19qpl/hourly-solana-bot-2-20261223/rank.svg)](https://make.fun/c/u-anhtan7d123-hourly-solana-trading-3554cf3e)
+[![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e/qaz19qpl/hourly-solana-bot-2-20261223/reward.svg)](https://make.fun/c/u-anhtan7d123-hourly-solana-trading-3554cf3e)
 [![GitHub](https://img.shields.io/badge/GitHub-qaz19qpl-181717?logo=github)](https://github.com/qaz19qpl)
 
 A deterministic trading bot for the make.fun hourly Solana bars replay
